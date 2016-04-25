@@ -21,20 +21,31 @@ Examples
 
 This list of examples is not comprehensive:
 
+```
 tx -h 192.168.0.32         # send audio from default soundcard to the given host
 rx                         # receive audio and play it
+```
 
+```
 tx -h 192.168.0.32 -b 32   # send audio as above, with a lower 32kbps data rate
 tx -h 192.168.0.32 -m 128  # larger buffer for a non-professional soundcard
+```
 
+```
 tx -h 192.168.0.32 -f 480  # smaller frames for decreased latency
 rx -j 4                    # smaller jitter buffer for decreased latency
+```
 
+```
 tx -h 239.0.0.1            # send audio over multicast
 rx -h 239.0.0.1            # recieve audio from the above
+```
 
+```
 tx -?                      # full list of transmitter parameters
 rx -?                      # full list of receiver parameters
+```
+
 Each pair of commands feeds audio in one direction only, but multiple sets of tx/rx commands can be used. This means it's easy to use different parameters for eg. a low-quality talkback channel, or an additional monitoring channel.
 
 Paul Evans has contributed some notes on how to play an application into trx.
